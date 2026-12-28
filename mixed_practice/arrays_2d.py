@@ -140,7 +140,7 @@ def tictactoe():
                 print(data[x][y], "wins")
                 return                             
 
-def negger():
+def remove_negatives():
     data = [
             [4, -2, 7],
             [-5, 8, -1],
