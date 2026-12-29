@@ -1,4 +1,4 @@
-# PERSONAL-PYTHON-PRACTICE
+# PERSONAL-PYTHON-3 MONTH-PRACTICE
 A compilation of all the codes ive written, starting October 2026.
 
 ## What's inside
